@@ -20,3 +20,11 @@ nav{position:fixed;inset:auto 0 0;display:flex;background:var(--c);border-top:1p
 nav button{flex:1;flex-direction:column;gap:2px;background:none;color:var(--m);font-size:11px;padding:6px 0}nav button.on{background:var(--o);color:var(--k)}
 dialog{margin:auto;width:min(94vw,460px);max-height:90vh;border:0;border-radius:24px;padding:18px;background:var(--bg);color:var(--k)}dialog::backdrop{background:#0008}
 #toast{position:fixed;left:16px;right:16px;bottom:96px;background:var(--k);color:#fff;padding:12px;border-radius:14px;text-align:center;display:none;z-index:9}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-top:8px}.chips button{flex:none;padding:7px 12px;font-size:13px}
+.grid.kas{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.grid.mini{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.grid button{position:relative;min-width:0;justify-content:flex-start;overflow-wrap:anywhere;line-height:1.25}
+.grid.kas button{padding:6px 4px;font-size:11.5px}.grid.kas .pic{height:58px;object-fit:contain}.grid.kas small{font-size:11px}
+.grid.mini button{padding:4px;font-size:10px}.grid.mini .pic{height:46px;object-fit:contain}
+em{position:absolute;top:2px;right:2px;min-width:22px;height:22px;border-radius:11px;background:var(--r);color:#fff;font:700 12px/22px system-ui;padding:0 5px}
+.bars{display:flex;gap:8px;align-items:flex-end;margin:0}.bars div{flex:1;text-align:center}.bars i{display:block;background:var(--o);border-radius:6px 6px 0 0;min-height:3px}
+.float{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:5}
