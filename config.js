@@ -1,7 +1,8 @@
-// Ganti dengan konfigurasi dari Firebase > Project settings > Your apps
 const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI.firebaseapp.com",
-  projectId: "ISI_PROJECT_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyChLUWOQkC1D9bTAVqjbWHbNADm50Yyj1g",
+  authDomain: "toko-alfath.firebaseapp.com",
+  projectId: "toko-alfath",
+  storageBucket: "toko-alfath.firebasestorage.app",
+  messagingSenderId: "484654941693",
+  appId: "1:484654941693:web:e73e7c3d089df76dfa8594"
 };
